@@ -38,5 +38,5 @@ Like addColumn, but position is no longer optional and will determine what colum
 ## demonnic.TableMAker:replaceRow(rowInformation, position)
 like addRow, but position is no longer optional and will determine what row is replace by this one
 
-## demonnic.TableMAker:assemble()
+## demonnic.TableMaker:assemble()
 This returns the table, all formatted and colorized, as a string suitable for running through the echo of your choice (see formatType option above)
