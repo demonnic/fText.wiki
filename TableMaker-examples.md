@@ -2,15 +2,12 @@
 To create a basic starting table with default options, all we have to do is
 ```lua
 testMaker = demonnic.TableMaker:new()
-```
-Though by itself, it won't really do much. So let's add a few columns to it
-```lua
+-- Though by itself, it won't really do much. So let's add a few columns to it
 testMaker:addColumn({name = "col1", width = 15, textColor = "<orange>"})
 testMaker:addColumn({name = "col2", width = 20, textColor = "<green>"})
 testMaker:addColumn({name = "col3", width = 30, textColor = "<purple>"})
-```
-These are fairly minimal format options, but are enough for our demonstration purposes. So now we've described the formatting for our table, let's add some information to display and print it out.
-```lua
+-- These are fairly minimal format options, but are enough for our demonstration purposes. 
+-- So now we've described the formatting for our table, let's add some information to display and print it out.
 testMaker:addRow({"row 1 col 1", "row 1 col 2", "row 1 col 3"})
 testMaker:addRow({"row 2 col 1", "row 2 col 2", "row 2 col 3"})
 testMaker:addRow({"row 3 col 1", "row 3 col 2", "row 3 col 3"})
