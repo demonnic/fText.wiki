@@ -50,4 +50,4 @@ cecho(testMaker:assemble())
 ```
 [[images/blueSep.png]]
 
-I hope you're starting to see the kinds of things you can do with this, and how it may make formatting large amounts of items for display on your miniconsoles or main console a bit easier.
+I hope you're starting to see the kinds of things you can do with this, and how it may make formatting large amounts of items for display on your miniconsoles or main console a bit easier. For further information on the options available, please see [TableMaker](../TableMaker)
