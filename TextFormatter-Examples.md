@@ -1,5 +1,5 @@
 # Just show me the thing
-These work largely the same as fText. For more examples of formatting text, please see [fText examples](https://github.com/demonnic/fText/wiki/fText-Examples)
+These work largely the same as fText. For more examples of formatting text, please see [fText examples](https://github.com/demonnic/fText/wiki/fText-Examples). Really the only difference in how this formats text versus fText() is that TextFormatter remembers its formatting options.
 
 Create a basic formatter and have it format a string
 ```lua
