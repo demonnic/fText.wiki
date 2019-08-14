@@ -32,6 +32,12 @@ options is a table which contains options for the overall table itself. Where co
 * rowInformation is an indexed table containing the strings to be formatted for the table. an example for a 3 column table might be `{ "healing", "bloodvial12583", "40" }` Entries can also be functions, so long as the function returns a string.
 * position is optional, and if provided will insert the row at the specified position in the table. If not specified, row will be placed at the end.
 
+## demonnic.TableMaker:deleteRow(position)
+* position is the row you want to delete. 
+
+## demonnic.TableMaker:deleteColumn(position)
+* position is the column you want to delete.
+
 ## demonnic.TableMaker:setCell(row, column, entry)
 * row is the row number for the cell you want to change
 * column is the column number for the cell you want to change
