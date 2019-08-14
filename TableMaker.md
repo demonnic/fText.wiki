@@ -29,8 +29,13 @@ options is a table which contains options for the overall table itself. Where co
 * position is optional, and if provided will insert the column at the specified position. If not specified, column will be placed at the end.
 
 ## demonnic.TableMaker:addRow(rowInformation, position)
-* rowInformation is an indexed table containing the strings to be formatted for the table. an example for a 3 column table might be `{ "healing", "bloodvial12583", "40" }`
+* rowInformation is an indexed table containing the strings to be formatted for the table. an example for a 3 column table might be `{ "healing", "bloodvial12583", "40" }` Entries can also be functions, so long as the function returns a string.
 * position is optional, and if provided will insert the row at the specified position in the table. If not specified, row will be placed at the end.
+
+## demonnic.TableMaker:setCell(row, column, entry)
+* row is the row number for the cell you want to change
+* column is the column number for the cell you want to change
+* entry is what you want to put in the cell. Can be a string, or a function that returns a string. 
 
 ## demonnic.TableMaker:replaceColumn(options, position)
 Like addColumn, but position is no longer optional and will determine what column is replaced by this one
