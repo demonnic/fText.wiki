@@ -1,5 +1,9 @@
 # Concept
-Formatting text into nice looking tables is something that comes up fairly frequently in text based gaming. And since I've created reusable formatting objects, I decided to leverage them to make a TableMaker object. You create the table, then add the columns of information you want to it. Each column is a formatter which will be used to format the text in that column. In addition to the usual TextFormatter options, they also have an options name field, which can be used to optionally print the table headings. You then add rows to it, and each row is a table of the strings you want formatted and placed in the table. See [here](https://github.com/demonnic/fText/wiki/TableMaker-examples) for example snippets.
+Formatting text into nice looking tables is something that comes up fairly frequently in text based gaming. And since I've created reusable formatting objects, I decided to leverage them to make a TableMaker object. You create the table, then add the columns of information you want to it. Each column is a formatter which will be used to format the text in that column. In addition to the usual TextFormatter options, they also have an options name field, which can be used to optionally print the table headings. You then add rows to it, and each row is a table of the strings you want formatted and placed in the table. 
+
+See [here](https://github.com/demonnic/fText/wiki/TableMaker-examples) for example snippets.
+<br>
+See [here](https://demonnic.github.io/fText/modules/demonnic.TableMaker.html) for the API Docs
 
 # Usage
 ## demonnic.TableMaker:new(options)
@@ -23,6 +27,14 @@ options is a table which contains options for the overall table itself. Where co
   * the character used in between columns. Defaults to `|`
 * separatorColor
   * the color used for the separators, the things which divide the rows and columns internally. (separator and rowSeparator will be this color) Defaults to being the same as frameColor if not explicitly set.
+* autoEcho
+  * when set to true will echo the table automatically to the console set via autoEchoConsole, or the main window if autoEchoConsole is not set. Still returns the formatted table (unless allowPopups is set, see below)
+* autoEchoConsole
+  * MiniConsole to autoEcho to. If this is not set it will autoEcho to the main console.
+* autoClear
+  * If you have autoEcho set and you are echoing to a miniconsole (have autoEchoConsole set to anything but "main") then setting this to true will automatically clear the console before echoing to it.
+* allowPopups
+  * setting this to true allows you to make cells in the table clickable, as well as give them right-click menus. please see [ClickableTables](https://github.com/demonnic/fText/wiki/ClickableTables)
 
 ## demonnic.TableMaker:addColumn(options, position)
 * options is the table of options to be passed to demonnic.TextFormatted:new(). Please see TextFormatter for valid options. There is also an additional `name` option, which is used if printHeaders is true. 
