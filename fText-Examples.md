@@ -37,7 +37,7 @@ Right Aligned, spacer inside, `<green>` capColor, `<purple>` spacerColor, `<red>
 ```lua
 cecho(demonnic:fText("some text", {alignment = "right", width = 30, cap = "|", spacer = ".", inside = true, capColor = "<green>", spacerColor = "<purple>", textColor = "<red>", formatType = 'c'}))
 --or alternately
-cecho(demonnic:fText("some text", {alignment = "right", width = 30, cap = "|", spacer = ".", inside = true, capColor = "<green>", spacerColor = "<purple>", textColor = "<red>"}))
+cecho(demonnic:cfText("some text", {alignment = "right", width = 30, cap = "|", spacer = ".", inside = true, capColor = "<green>", spacerColor = "<purple>", textColor = "<red>"}))
 ```
 [[images/fText6.png]]
 
