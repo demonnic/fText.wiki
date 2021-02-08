@@ -1,3 +1,5 @@
+# fText is now maintained as part of the [MDK](https://github.com/demonnic/MDK)
+
 # Welcome
 Thank you for picking fText, demonnic's library for formatting text in Mudlet!
 fText is currently comprised of 3 main parts, the string formatter, a reusable string formatter, and a tablemaker for creating formatted, complex text displays. 
